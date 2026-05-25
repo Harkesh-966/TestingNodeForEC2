@@ -3,7 +3,8 @@ const app = express();
 const port = 3000;
 
 app.get('/health', (req, res) => {
-    res.send('Hello World!');
+    console.log('Health check endpoint hit');
+    res.send('Health check passed!');
 });
 
 app.listen(port, () => {
